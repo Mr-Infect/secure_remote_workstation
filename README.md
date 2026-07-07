@@ -26,9 +26,9 @@ graph TD
     end
 
     A -->|1. Encrypted Connection| B
-    B -->|2. Secure Tunnel| HostNetwork
-    HostNetwork -->|3. WoL (if asleep)| E
-    HostNetwork -->|4. Stream Data| D
+    B -->|2. Secure Tunnel to LAN| C
+    B -->|4. Secure Tunnel to Host| D
+    C -->|3. WoL if asleep| E
     D -->|5. NVENC Video Stream| A
 
     style A fill:#e6f7ff,stroke:#1890ff,stroke-width:2px
